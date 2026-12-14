@@ -1,3 +1,6 @@
+# Name: Nguyen Minh Hoang
+# Student ID: 26560020
+# Purpose: Decode a 32-bit MIPS machine code instruction into its binary fields (op, rs, rt, rd, funct, and signed imm).
 .data
 code:   .word 0x8E09FFFC
 mOp:    .asciiz "op    = "
