@@ -1,3 +1,6 @@
+# Name: Nguyen Minh Hoang
+# Student ID: 26560020
+# Purpose: Update a student's quiz score in memory and print pass/fail status to observe the MIPS single-cycle datapath.
 # Listing 1 - update one score of class A
         .data
 classA: .word 72, 55, 90, 48, 63, 85, 39, 77, 60, 94
